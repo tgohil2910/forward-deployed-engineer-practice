@@ -1,0 +1,24 @@
+[project]
+name = "forward-deployed-engineer-practice"
+version = "1.0.0"
+requires-python = ">=3.9"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = [
+  "phase-01-foundations/tests",
+  "phase-02-context-rag/tests",
+  "phase-03-agents-tools/tests",
+  "phase-04-evals-security/tests",
+  "phase-05-optimization-finetuning/tests",
+  "phase-06-system-design/tests",
+  "phase-07-voice-interviews/tests",
+]
